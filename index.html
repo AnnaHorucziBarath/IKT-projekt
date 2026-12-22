@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUNFLOW | Running Essentials</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">RUN<span>FLOW</span>.</a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Shop</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <button class="cart-button" id="open-cart">
+    <span>Bag</span>
+    <span class="cart-count" id="basket-count">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="eyebrow">RUN YOUR OWN WAY</span>
+      <h1>Every run<br>starts with <span>you.</span></h1>
+      <p>Everything you need to move further, run faster and feel better.</p>
+      <a href="#products" class="hero-button">Explore collection ↗</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero.jpg" alt="Runner outdoors">
+    </div>
+    <div class="hero-tag">MOVE MORE. FEEL MORE.</div>
+  </section>
+
+  <section class="benefits">
+    <div>✳ Quality running gear</div>
+    <div>✳ Designed for movement</div>
+    <div>✳ Made for every runner</div>
+  </section>
+
+  <section class="products-section" id="products">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">THE ESSENTIALS</span>
+        <h2>Gear up & go.</h2>
+      </div>
+      <p>12 essentials. Endless possibilities.</p>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <span class="eyebrow">OUR PHILOSOPHY</span>
+    <h2>It's not about the finish line.<br>It's about every step.</h2>
+    <p>RUNFLOW brings together the essentials that make every run better. Find your pace and enjoy the journey.</p>
+  </section>
+</main>
+
+<footer>
+  <a href="#" class="logo">RUN<span>FLOW</span>.</a>
+  <p>© 2026 RUNFLOW. Move your way.</p>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-panel" id="cart-panel">
+  <div class="cart-header">
+    <h2>Your bag <span id="cart-heading-count">(0)</span></h2>
+    <button id="close-cart" class="close-button">×</button>
+  </div>
+
+  <div class="basket-items" id="basket-items">
+    <p class="empty-basket">Your bag is waiting for your next run.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="subtotal">
+      <span>Subtotal</span>
+      <strong id="basket-total">€0.00</strong>
+    </div>
+    <p>Shipping calculated at checkout.</p>
+    <button class="checkout-button" id="checkout-button">Continue to checkout →</button>
+    <p class="cart-message" id="basket-message"></p>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
